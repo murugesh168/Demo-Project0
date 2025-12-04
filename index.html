@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/jpg" href="Images/pexels-josh-hild-1270765-2422461.jpg">
+</head>
+<body>
+    <div id="form">
+    <form action="#" method="post">
+        <h2>Admission Form</h2>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <table>
+            <tr>
+               <td>Gender:</td>
+               <td><input type="radio" name="gender" > Male</td>
+               <td><input type="radio" name="gender" > Female </td>
+               <td><input type="radio" name="gender" > Others </td>
+            </tr>
+        </table><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="nationality">Nationality:</label><br>
+        <input type="text" id="nationality" name="nationality" required><br><br>
+
+        <label for="state">Sate:</label><br>
+        <input type="text" id="state" name="state" required><br><br>
+
+        <label for="district">District:</label><br>
+        <input type="text" id="district" name="district" required><br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="50" required></textarea><br><br>
+
+        <label for="sslc mark">SSLC Mark:</label><br>
+        <input type="number" id="sslc mark" name="sslc mark" required>/500<br><br>
+        
+        <label for="hsc mark">HSC Mark:</label><br>
+        <input type="number" id="hsc mark" name="hsc mark" required>/600<br><br>
+
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course" required>
+            <option value="">--Please choose an option--</option>
+            <option value="engineering">Engineering</option>
+            <option value="business_administration">Business Administration</option>
+            <option value="psychology">Psychology</option>
+            <option value="medical">Medical</option>
+        </select><br><br>
+        
+        <label for="department">Select Department:</label><br>
+        <select id="department" name="department" required>
+            <option value="">--Please choose an option--</option>
+            <option value="mechanical_engineering">Mechanical Engineering</option>
+            <option value="information_technology">Information Technology</option>
+            <option value="civil_engineering">Civil Engineering</option>
+            <option value="computer_science">Computer Science</option>
+            <option value="electronics_communication">Electronics and Communication</option>
+            <option value="business_management">Business Management</option>
+            <option value="human_psychology">Human Psychology</option>
+            <option value="siddha/ayurvedha">Siddha/Ayurvedha</option>
+        </select><br><br>
+
+        <label for="hobbies">Hobbies:</label><br>
+        <input type="text" id="hobbies" name="hobbies" required><br><br>
+        
+        <center>
+        <button type="submit">Submit</button>
+        </center>
+    </form>
+    </div>
+</body>
+</html>
